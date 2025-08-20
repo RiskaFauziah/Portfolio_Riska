@@ -1,0 +1,249 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+      margin: 0;
+      padding-top: 55px; /* sesuaikan dengan tinggi navbar */
+    }
+
+    header {
+    display: flex;
+    align-items: center;          /* Membuat isi header sejajar vertikal */
+    gap: 2rem;
+    background: #3e4a61;
+    color: #fff;
+    padding: 3rem 2rem;
+    }
+
+    header img {
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-left: 15%;
+    }
+
+    header .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;     /* Tengah secara vertikal dalam info */
+    height: 100%;
+    max-width: 100%;             
+    text-align: left;  
+    }
+
+    header .info h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    }
+
+    header .info p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+  position: fixed;          /* biar menempel saat scroll */
+  top: 0;                   /* di bagian paling atas */
+  left: 0;
+  width: 100%;              /* memenuhi lebar layar */
+  background: #2c3546;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem;
+  z-index: 1000;    
+  border-bottom: none;        /* biar selalu di atas elemen lain */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* bayangan bawah opsional */
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #adb5bd;
+}
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 1rem;
+    flex-wrap: wrap; /* agar rapi saat layar kecil */
+    }
+
+    .flex-container ul {
+    flex: 1;
+    padding-left: 1.5rem;
+    }
+
+    .logo-upi {
+    width: 300px;
+    max-width: 100%; 
+    height: auto;
+    object-fit: contain;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #2f3e46;
+    }
+    .project, .certificate {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+
+
+    .certificates {
+      margin: 3rem auto;
+      text-align: left;
+      max-width: 1100px;
+      padding: 0 1rem;
+    }
+
+    .certificates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Fleksibel */
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .certificate {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .certificate:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    .certificate img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 0.8rem;
+      transition: transform 0.3s ease;
+    }
+
+    .certificate img:hover {
+      transform: scale(1.03);
+    }
+
+    .certificate h4 {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+      color: #2f3e46;
+    }
+
+    .certificate p {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Responsif */
+    @media (max-width: 992px) {
+      .certificates-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+      }
+    }
+
+    @media (max-width: 600px) {
+      .certificates-grid {
+        grid-template-columns: 1fr; /* 1 kolom */
+      }
+    }
+
+    .gallery-section {
+      margin-bottom: 3rem;
+    }
+
+    .gallery-section h4 {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);  /* Bikin 5 kolom sejajar */
+      gap: 1.5rem;
+      justify-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .gallery-item {
+      background-color: #fff;
+      padding: 1rem;
+      width: 250px;
+      border-radius: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+
+    .skills ul, .about ul {
+      padding-left: 1.5rem;
+      list-style: disc;
+    }
+    footer {
+      background: #2f3e46;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+    .btn {
+      background: #354f52;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 1rem;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #52796f;
+    }
